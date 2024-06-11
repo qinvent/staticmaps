@@ -34,7 +34,7 @@
   "dependencies": {
     "babel-runtime": "^6.26.0",
     "gm": "^1.23.0",
-    "jimp": "^0.2.27",
+    "jimp": "^0.22.12",
     "lodash": "^4.17.4",
     "request": "^2.79.0",
     "request-promise": "^4.1.1"
